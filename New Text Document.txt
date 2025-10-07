@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TRG Travel - Descoperă lumea alături de noi. Oferim servicii turistice personalizate și pachete de vacanță unice." />
+  <title>TRG Travel | Agenție de Turism</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: 'Arial', sans-serif; color: #222; background: #fff; line-height: 1.6; }
+    header { position: fixed; width: 100%; background: rgba(255,255,255,0.95); box-shadow: 0 2px 5px rgba(0,0,0,0.1); z-index: 1000; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; max-width: 1200px; margin: auto; }
+    nav .logo { font-weight: bold; font-size: 1.5rem; color: #008080; }
+    nav ul { list-style: none; display: flex; gap: 1.2rem; }
+    nav a { text-decoration: none; color: #333; font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: #008080; }
+
+    section { padding: 100px 20px; max-width: 1200px; margin: auto; }
+    h2 { font-size: 2rem; margin-bottom: 1rem; color: #008080; text-align: center; }
+
+    #home { 
+      height: 100vh; 
+      display: flex; flex-direction: column; justify-content: center; align-items: center; 
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff; text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+    #home h1 { font-size: 3rem; margin-bottom: 1rem; }
+    #home p { font-size: 1.2rem; max-width: 600px; text-align: center; }
+    #home button { padding: 0.8rem 1.5rem; border: none; border-radius: 6px; background: #008080; color: #fff; font-weight: bold; cursor: pointer; transition: 0.3s; }
+    #home button:hover { background: #006666; }
+
+    #about p { max-width: 800px; margin: auto; text-align: center; }
+
+    .services-grid, .products-grid, .testimonials-grid { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+      gap: 1.5rem; 
+      margin-top: 2rem; 
+    }
+    .card {
+      padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center; transition: transform 0.3s; background: #fff;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .testimonial { font-style: italic; color: #444; }
+    .testimonial strong { display: block; margin-top: 0.5rem; color: #008080; }
+
+    form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 1rem; }
+    input, textarea, select { padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 0.8rem; background: #008080; color: #fff; border: none; border-radius: 6px; cursor: pointer; transition: 0.3s; }
+    button:hover { background: #006666; }
+
+    iframe { width: 100%; height: 350px; border: none; border-radius: 10px; margin-top: 1rem; }
+
+    footer { text-align: center; padding: 2rem; background: #f4f4f4; color: #555; }
+
+    @media (max-width: 768px) {
+      nav ul { flex-direction: column; display: none; background: #fff; position: absolute; top: 60px; right: 0; width: 200px; border-radius: 8px; }
+      nav ul.show { display: flex; }
+      .menu-toggle { display: block; cursor: pointer; font-size: 1.5rem; color: #008080; }
+    }
+    @media (min-width: 769px) {
+      .menu-toggle { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">TRG Travel</div>
+      <div class="menu-toggle">☰</div>
+      <ul>
+        <li><a href="#home">Acasă</a></li>
+        <li><a href="#about">Despre</a></li>
+        <li><a href="#services">Servicii</a></li>
+        <li><a href="#products">Produse</a></li>
+        <li><a href="#testimonials">Testimoniale</a></li>
+        <li><a href="#request">Cerere de pachet</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Bun venit la TRG Travel</h1>
+    <p>Descoperă lumea alături de noi. Experiențe de neuitat în fiecare colț al lumii.</p>
+    <a href="#request"><button>Rezervă acum</button></a>
+  </section>
+
+  <section id="about">
+    <h2>Despre noi</h2>
+    <p>TRG Travel este o agenție de turism dedicată pasionaților de aventură și relaxare. Oferim pachete personalizate pentru orice destinație, adaptate nevoilor și bugetului tău.</p>
+  </section>
+
+  <section id="services">
+    <h2>Serviciile noastre</h2>
+    <div class="services-grid">
+      <div class="card"><h3>Turism intern</h3><p>Descoperă frumusețile României alături de ghizii noștri locali.</p></div>
+      <div class="card"><h3>Vacanțe externe</h3><p>Explorează destinații exotice din întreaga lume cu pachetele noastre all-inclusive.</p></div>
+      <div class="card"><h3>City Breaks</h3><p>Escapade rapide în marile capitale europene.</p></div>
+    </div>
+  </section>
+
+  <section id="products">
+    <h2>Produsele noastre</h2>
+    <div class="products-grid">
+      <div class="card"><h3>Grecia</h3><p>7 nopți la mare, hotel 4⭐, mic dejun inclus.</p></div>
+      <div class="card"><h3>Paris</h3><p>City break de 3 zile cu tur ghidat al orașului.</p></div>
+      <div class="card"><h3>Bali</h3><p>Pachet de lux 10 zile cu experiențe unice.</p></div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>Ce spun clienții noștri</h2>
+    <div class="testimonials-grid">
+      <div class="card testimonial">„O experiență minunată! Organizare excelentă și ghizi profesioniști.” <strong>- Andreea M.</strong></div>
+      <div class="card testimonial">„Totul a fost perfect! Cu siguranță voi călători din nou cu TRG Travel.” <strong>- Radu T.</strong></div>
+      <div class="card testimonial">„Recomand cu încredere! Pachetul pentru Grecia a fost de vis.” <strong>- Ioana C.</strong></div>
+    </div>
+  </section>
+
+  <section id="request">
+    <h2>Cerere de pachet personalizat</h2>
+    <form action="https://formspree.io/f/maylxyzq" method="POST">
+      <input type="text" name="nume" placeholder="Nume complet" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <select name="destinatie" required>
+        <option value="">Alege destinația</option>
+        <option>Europa</option>
+        <option>Asia</option>
+        <option>Africa</option>
+        <option>America</option>
+      </select>
+      <textarea name="mesaj" rows="4" placeholder="Detalii despre pachetul dorit"></textarea>
+      <button type="submit">Trimite cererea</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📍 București, România<br>📞 +40 712 345 678<br>✉️ contact@trgtravel.ro</p>
+
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2848.465972601033!2d26.10253801573553!3d44.4267671791029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b1ff2d7b54bb7f%3A0x6c5c18a02e302fa0!2sBucurești!5e0!3m2!1sro!2sro!4v1696500000000!5m2!1sro!2sro"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TRG Travel. Toate drepturile rezervate.</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('nav ul');
+    menuToggle.addEventListener('click', () => navLinks.classList.toggle('show'));
+  </script>
+</body>
+</html>
